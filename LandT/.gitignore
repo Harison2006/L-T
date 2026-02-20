@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+backend/.venv/
+frontend/dist/
+frontend/.vite/
+*.log
+*.tmp
+*.step
+*.stp
+*.iges
+uploads/

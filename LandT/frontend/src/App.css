@@ -1,0 +1,161 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.title {
+  font-weight: 700;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.hint {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.leftPane {
+  flex: 1;
+  min-width: 0;
+}
+
+.rightPane {
+  width: 380px;
+  border-left: 1px solid rgba(148, 163, 184, 0.15);
+  padding: 12px;
+  overflow: auto;
+}
+
+.panelSection {
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.sectionTitle {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.label {
+  width: 120px;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.number {
+  width: 110px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: transparent;
+}
+
+.meta {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.muted {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.warnings {
+  margin-top: 10px;
+}
+
+.warningItem {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.error {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #fca5a5;
+}
+
+.kv {
+  display: grid;
+  gap: 6px;
+}
+
+.kvRow {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 8px;
+}
+
+.k {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.v {
+  font-size: 12px;
+}
+
+.list {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.issue {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.issue.critical {
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+.issue.warning {
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.issueTitle {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.issueMsg {
+  font-size: 12px;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.suggestion {
+  font-size: 12px;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
